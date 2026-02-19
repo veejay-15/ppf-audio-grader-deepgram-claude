@@ -1,0 +1,32 @@
+/* Custom spinner animation */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Drag over visual feedback */
+.drag-over {
+  border-color: #2c5f2d !important;
+  background-color: #f0fdf4 !important;
+  transform: scale(1.02);
+}
+
+/* Smooth transitions */
+#dropZone {
+  transition: all 0.2s ease;
+}
+
+/* Email preview styling within the iframe-like container */
+#emailPreview img {
+  max-width: 100%;
+}
+
+/* Make the form look good at any width (for iframe embedding) */
+@media (max-width: 480px) {
+  .max-w-2xl {
+    padding: 12px;
+  }
+
+  form {
+    padding: 20px !important;
+  }
+}
